@@ -1,23 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap');
 
-/* GENERAL STYLING*/
+:root {
+    --cream: #fffaf5;
+    --light-pink: #f3e3d7;
+    --brown: #49352d;
+    --dark-brown: #704b3a;
+    --rose: #9b6255;
+    --muted-rose: #8b6555;
+    --soft-pink: #f3d5cc;
+    --border-color: #e5cfc0;
+    --white: #ffffff;
+}
+
+/* GENERAL STYLING */
+
+* {
+    box-sizing: border-box;
+}
 
 body {
     margin: 0;
     padding: 0;
-    font-family: Georgia, serif;
-    background-color: #fffaf5;
-    color: #49352d;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--cream);
+    color: var(--brown);
+    font-size: 1rem;
+    line-height: 1.6;
 }
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+main {
+    text-align: center;
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
 
 /* HEADER */
 
 header {
-    background-color: #f3e3d7;
+    background-color: var(--light-pink);
     text-align: center;
-    padding: 20px;
+    padding: 1.25rem;
 }
-
-/* Logo and bakery name */
 
 header table {
     margin: auto;
@@ -25,44 +54,51 @@ header table {
 }
 
 header table img {
-    width: 65px;
+    width: 4rem;
     border-radius: 50%;
 }
 
 header h1 {
-    font-size: 38px;
-    margin-left: 12px;
-    color: #704b3a;
+    font-size: 2.4rem;
+    margin-left: 0.75rem;
+    color: var(--dark-brown);
 }
 
 header p {
     font-style: italic;
-    color: #8b6555;
+    color: var(--muted-rose);
 }
 
-/* ===== NAVIGATION ===== */
+/* NAVIGATION */
 
 nav {
-    margin-top: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--light-pink);
 }
 
 nav a {
     text-decoration: none;
-    color: #704b3a;
+    color: var(--dark-brown);
     font-weight: bold;
-    font-size: 16px;
+    font-size: 1rem;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
-    color: #c17b75;
+    color: var(--rose);
 }
 
-
-
+nav a:focus-visible {
+    outline: 2px solid var(--dark-brown);
+    outline-offset: 4px;
+}
 
 
 /* ===== HOMEPAGE MAIN SECTION ===== */
@@ -169,4 +205,325 @@ footer {
 footer hr {
     border: 0;
     border-top: 1px solid #d8b9a9;
+}
+
+
+/*second page*/
+
+
+
+
+
+
+/* Main collection heading */
+main > h2 {
+    color: #704b3a;
+    font-size: 36px;
+    margin-top: 45px;
+}
+
+main > p {
+    color: #8b6555;
+    font-size: 17px;
+}
+
+/* Individual cake sections */
+main section {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(73, 53, 45, 0.08);
+}
+
+main section h3 {
+    color: #9b6255;
+    font-size: 26px;
+}
+
+/* Cake images */
+main figure {
+    margin: 20px auto;
+}
+
+main figure img {
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main figcaption {
+    margin-top: 12px;
+    color: #8b6555;
+    font-style: italic;
+}
+
+/* Custom cake links */
+main a {
+    color: #9b6255;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+main a:hover {
+    color: #704b3a;
+    text-decoration: underline;
+}
+
+/* Cake price section */
+body > section {
+    background-color: #f3e3d7;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+body > section h2 {
+    color: #704b3a;
+    font-size: 30px;
+}
+
+body > section table {
+    width: 90%;
+    max-width: 750px;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+body > section th,
+body > section td {
+    padding: 15px;
+    border: 1px solid #e5cfc0;
+}
+
+body > section th {
+    background-color: #9b6255;
+    color: white;
+}
+
+body > section tr:nth-child(even) {
+    background-color: #fff5ef;
+}
+
+/* Cake images */
+main section h3 + figure img {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: 280px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(73, 53, 45, 0.15);
+}
+
+
+
+
+
+
+/* =================================
+   PAGE 3: CUSTOM ORDER
+================================= */
+
+/* Introduction section */
+
+main > section:first-child {
+    width: 90%;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background-color: var(--light-pink);
+    border-radius: 12px;
+}
+
+main > section:first-child h2 {
+    color: var(--dark-brown);
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+main > section:first-child p {
+    line-height: 1.8;
+}
+
+main > section:first-child ol,
+main > section:first-child ul {
+    display: inline-block;
+    text-align: left;
+    line-height: 2;
+}
+
+/* Form section */
+
+main > section:nth-child(2) {
+    width: 90%;
+    max-width: 850px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+main > section:nth-child(2) > h2 {
+    color: var(--dark-brown);
+    font-size: 2rem;
+}
+
+/* Form container */
+
+form {
+    width: 100%;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(73, 53, 45, 0.10);
+    text-align: left;
+}
+
+/* Fieldsets */
+
+fieldset {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+legend {
+    color: var(--rose);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0 0.5rem;
+}
+
+/* Labels */
+
+fieldset label {
+    color: var(--brown);
+    font-weight: 600;
+}
+
+/* Text inputs */
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"] {
+    display: block;
+    width: 100%;
+    padding: 0.75rem;
+    margin: 0.5rem 0 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+/* Radio buttons and checkboxes */
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: var(--rose);
+    margin: 0.7rem 0.4rem;
+}
+
+/* File upload */
+
+input[type="file"] {
+    display: block;
+    max-width: 100%;
+    margin: 0.75rem 0;
+}
+
+/* Text area */
+
+textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    margin-top: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+    resize: vertical;
+}
+
+/* Focus styles */
+
+input:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--rose);
+    outline-offset: 3px;
+}
+
+/* Submit and reset buttons */
+
+form input[type="submit"],
+form input[type="reset"] {
+    padding: 0.8rem 1.5rem;
+    margin: 0.5rem 0.5rem 0.5rem 0;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--rose);
+    color: var(--white);
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover,
+form input[type="reset"]:hover {
+    background-color: var(--dark-brown);
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 599px) {
+
+    main > section:first-child,
+    main > section:nth-child(2) {
+        width: 95%;
+        padding: 1rem;
+    }
+
+    form {
+        padding: 1rem;
+    }
+
+    fieldset {
+        padding: 0.8rem;
+    }
+
+    main > section:first-child h2 {
+        font-size: 1.5rem;
+    }
+
+    form input[type="submit"],
+    form input[type="reset"] {
+        width: 100%;
+        margin: 0.5rem 0;
+    }
+}
+
+@media (min-width: 600px) {
+
+    form {
+        padding: 2rem;
+    }
+
+    main > section:first-child {
+        padding: 2rem;
+    }
 }
